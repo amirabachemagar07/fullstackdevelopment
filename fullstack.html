@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Full Stack Development | Amira Bache Magar</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@9..144,500;9..144,600;9..144,700&family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,500;0,6..12,600;0,6..12,700;1,6..12,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="fullstack">
+<div class="scroll-progress-track" aria-hidden="true"><div class="scroll-progress-bar" id="scrollProgressBar"></div></div>
+<nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><span class="brand-dot"></span>amira.dev</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-center" id="siteNav">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li>
+        <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+        <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+        <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+        <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<main class="page-main">
+<nav class="page-topic-nav" aria-label="Topic navigation">
+  <div class="container">
+    <div class="page-topic-nav-inner">
+<span class="page-topic-spacer"></span>
+      <a href="index.html" class="page-topic-home"><i class="bi bi-house-door"></i> Home</a>
+<a href="html.html" class="page-topic-link next">HTML <i class="bi bi-arrow-right"></i></a>
+    </div>
+  </div>
+</nav>
+<section id="fullstack" class="content-section page-content-section section-frontend">
+  <div class="container">
+
+    <div class="section-header" data-aos="fade-up" data-aos-duration="500">
+      <h2 class="section-title title-solid">What is Full Stack Development?</h2>
+      <p class="section-lead">Understanding the complete web development spectrum — from databases to user interfaces.</p>
+    </div>
+
+    <!-- Theory -->
+    <div class="row g-4 mb-5">
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+        <div class="solid-card h-100">
+          <div class="card-badge">Definition</div>
+          <h4>What Does "Full Stack" Mean?</h4>
+          <p>Full Stack Development refers to the ability to work across all layers of a web application — both the
+            <strong>front-end</strong> (what users see) and the <strong>back-end</strong> (server, database, and
+            application logic). A full-stack developer builds an entire product independently.</p>
+          <p>The term "stack" refers to the collection of technologies layered together to make a working application.
+            Popular stacks include <em>LAMP</em> (Linux, Apache, MySQL, PHP) and <em>MEAN</em> (MongoDB, Express,
+            Angular, Node).</p>
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+        <div class="solid-card h-100">
+          <div class="card-badge">Why It Matters</div>
+          <h4>Real-World Relevance</h4>
+          <p>Companies — especially startups — value full-stack developers because they reduce communication overhead,
+            understand the full picture, and can solve problems across boundaries. A developer who can design a
+            UI, write an API, query a database, and deploy to a server is extraordinarily versatile.</p>
+          <p>According to industry surveys, full-stack roles consistently rank among the most in-demand and
+            best-compensated engineering positions worldwide.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stack Diagram (Visual) -->
+    <div class="row mb-5" data-aos="fade-up" data-aos-delay="150">
+      <div class="col-12">
+        <div class="solid-card">
+          <div class="card-badge">Architecture Diagram</div>
+          <h4>The Three-Tier Web Architecture</h4>
+          <p class="mb-4">Every web application is built on three fundamental layers. Understanding how data flows through them is core to full-stack thinking.</p>
+          <div class="stack-diagram" id="stackDiagram">
+            <div class="stack-layer layer-frontend stack-layer-animate">
+              <div class="layer-icon"><i class="bi bi-display"></i></div>
+              <div class="layer-info">
+                <strong>Presentation Layer (Front-End)</strong>
+                <span>HTML · CSS · JavaScript · Bootstrap</span>
+                <small>What the user sees and interacts with in the browser</small>
+              </div>
+            </div>
+            <div class="layer-arrow">⬇ HTTP Request / Response ⬇</div>
+            <div class="stack-layer layer-backend stack-layer-animate">
+              <div class="layer-icon"><i class="bi bi-server"></i></div>
+              <div class="layer-info">
+                <strong>Application Layer (Back-End)</strong>
+                <span>PHP · Apache · REST APIs</span>
+                <small>Business logic — processes requests, runs rules, prepares data</small>
+              </div>
+            </div>
+            <div class="layer-arrow">⬇ SQL Queries ⬇</div>
+            <div class="stack-layer layer-database stack-layer-animate">
+              <div class="layer-icon"><i class="bi bi-database"></i></div>
+              <div class="layer-info">
+                <strong>Data Layer (Database)</strong>
+                <span>MySQL · PostgreSQL · SQLite</span>
+                <small>Persistent storage — saves and retrieves application data</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PHP Backend Explanation -->
+    <div class="row g-4 mb-5">
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+        <div class="solid-card h-100">
+          <div class="card-badge">Back-End</div>
+          <h4><i class="bi bi-filetype-php me-2 text-accent"></i>PHP — Server-Side Scripting</h4>
+          <p>PHP (Hypertext Preprocessor) is one of the world's most widely-used server-side scripting languages,
+            powering over 77% of websites with a known server-side language — including WordPress, Facebook (originally),
+            and Wikipedia.</p>
+          <p>PHP runs on the server, generates dynamic HTML, and communicates with databases before sending the final
+            page to the browser. The client never sees PHP code — only its output.</p>
+          <div class="code-block">
+            <div class="code-header"><span>PHP Example — Dynamic HTML generation</span><button class="copy-btn" data-target="php1">Copy</button></div>
+            <pre><code class="language-php" id="php1">&lt;?php
+  // Connect to MySQL database
+  $conn = new mysqli("localhost", "root", "", "portfolio_db");
+
+  // Query all projects from the database
+  $result = $conn->query("SELECT * FROM projects ORDER BY date DESC");
+
+  // Loop through results and output HTML
+  while ($row = $result->fetch_assoc()) {
+      echo "&lt;div class='project-card'&gt;";
+      echo "  &lt;h3&gt;" . htmlspecialchars($row['title']) . "&lt;/h3&gt;";
+      echo "  &lt;p&gt;"  . htmlspecialchars($row['description']) . "&lt;/p&gt;";
+      echo "&lt;/div&gt;";
+  }
+
+  $conn->close();
+?&gt;</code></pre>
+          </div>
+          <p class="mt-3 insight-text"><i class="bi bi-lightbulb-fill me-1"></i>
+            <strong>Best Practice:</strong> Always sanitise user input with <code>htmlspecialchars()</code>
+            or prepared statements to prevent XSS and SQL injection attacks.</p>
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+        <div class="solid-card h-100">
+          <div class="card-badge">Database</div>
+          <h4><i class="bi bi-database-fill me-2 text-accent"></i>MySQL — Relational Databases</h4>
+          <p>MySQL stores structured data in tables with rows and columns. PHP communicates with MySQL using
+            <strong>SQL (Structured Query Language)</strong> to create, read, update, and delete (CRUD) data.</p>
+          <div class="code-block">
+            <div class="code-header"><span>SQL Schema — Portfolio database</span><button class="copy-btn" data-target="sql1">Copy</button></div>
+            <pre><code class="language-sql" id="sql1">-- Create the portfolio database
+CREATE DATABASE portfolio_db;
+USE portfolio_db;
+
+-- Projects table
+CREATE TABLE projects (
+  id          INT AUTO_INCREMENT PRIMARY KEY,
+  title       VARCHAR(100)  NOT NULL,
+  description TEXT,
+  tech_stack  VARCHAR(200),
+  github_url  VARCHAR(255),
+  date        DATE
+);
+
+-- Insert a sample project
+INSERT INTO projects (title, description, tech_stack, date)
+VALUES (
+  'Student Grade Calculator',
+  'A PHP/MySQL web app for tracking grades',
+  'HTML, CSS, Bootstrap, PHP, MySQL',
+  CURDATE()
+);</code></pre>
+          </div>
+          <p class="mt-3 insight-text"><i class="bi bi-lightbulb-fill me-1"></i>
+            <strong>Best Practice:</strong> Use <code>prepared statements</code> (PDO or MySQLi) instead of
+            raw string concatenation in queries to prevent SQL injection.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Skills -->
+    <div class="row" data-aos="fade-up" data-aos-delay="150">
+      <div class="col-12">
+        <div class="solid-card">
+          <div class="card-badge">Skills Assessment</div>
+          <h4>My Full-Stack Skill Levels</h4>
+          <p class="mb-4">Progress bars representing current proficiency across the full stack.</p>
+          <div class="skills-grid">
+            <div class="skill-item">
+              <div class="skill-label"><span>HTML5</span><span class="skill-pct">90%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="90" style="--w:90%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-label"><span>CSS3 &amp; Animations</span><span class="skill-pct">85%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="85" style="--w:85%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-label"><span>Bootstrap 5</span><span class="skill-pct">88%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="88" style="--w:88%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-label"><span>JavaScript (ES6+)</span><span class="skill-pct">80%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="80" style="--w:80%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-label"><span>PHP &amp; MySQL</span><span class="skill-pct">72%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="72" style="--w:72%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-label"><span>Git &amp; GitHub</span><span class="skill-pct">78%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="78" style="--w:78%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <p class="footer-name">Amira Bache Magar</p>
+        <p class="footer-sub">CET138 Full Stack Development Â· ISMT College, Chitwan</p>
+      </div>
+      <div class="col-md-6 text-md-end mt-3 mt-md-0">
+        <div class="footer-links">
+          <a href="mailto:amirabachemagar2004@gmail.com"><i class="bi bi-envelope-fill"></i> amirabachemagar2004@gmail.com</a>
+          <a href="tel:+9779812983556"><i class="bi bi-telephone-fill"></i> +977 9812983556</a>
+        </div>
+        <p class="footer-copy mt-2">Â© <span id="footerYear"></span> Amira Bache Magar Â· CET138 ePortfolio</p>
+        <p class="footer-dynamic mt-1"><small id="footerVisitInfo"></small></p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-javascript.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-css.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-markup.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-php.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-sql.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

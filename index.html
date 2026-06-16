@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amira Bache Magar | Full Stack Developer Portfolio</title>
+
+  <!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- AOS Animate on Scroll -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <!-- Google Fonts: humanist type (Fraunces + Nunito Sans) -->
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@9..144,500;9..144,600;9..144,700&family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,500;0,6..12,600;0,6..12,700;1,6..12,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <!-- Prism.js syntax highlighting -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism.min.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="home">
+
+<!-- Dynamic scroll progress (updated by JavaScript) -->
+<div class="scroll-progress-track" aria-hidden="true">
+  <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+</div>
+
+<!-- ============================================================
+     NAVBAR
+============================================================ -->
+<nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <span class="brand-dot"></span>amira.dev
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-center" id="siteNav">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li>
+        <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+        <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+        <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+        <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ============================================================
+     HERO SECTION
+============================================================ -->
+<section id="hero" class="hero-section section-frontend">
+  <div class="hero-grid-bg" aria-hidden="true"></div>
+  <div class="container hero-content">
+    <div class="row align-items-center min-vh-100 py-5">
+      <div class="col-lg-7" data-aos="fade-up" data-aos-duration="600">
+        <p class="hero-subtitle">CET138 Assignment 1 · ePortfolio (Task 1)</p>
+        <p id="dynamicGreeting" class="dynamic-greeting" aria-live="polite"></p>
+        <h1 class="hero-title title-solid">
+          Hi, I'm <span class="highlight">Amira Bache Magar</span><br />
+          <span id="typingText" class="typing-text"></span><span class="cursor" aria-hidden="true">|</span>
+        </h1>
+        <p class="hero-desc">
+          This is a <strong>multi-page dynamic web application</strong> — five separate topic pages plus this home page.
+          JavaScript updates content live; each topic has its own URL and working demo.
+        </p>
+        <div class="hero-live-meta">
+          <span class="live-clock" id="liveClock" aria-label="Current date and time"></span>
+          <span class="meta-sep" aria-hidden="true">·</span>
+          <span id="exploreProgress">0% of topic pages visited</span>
+        </div>
+        <div class="hero-stats" id="heroStats" aria-label="Portfolio statistics"></div>
+        <div class="d-flex gap-3 flex-wrap mt-4">
+          <a href="fullstack.html" class="btn btn-primary-custom">Explore Full Stack <i class="bi bi-arrow-right"></i></a>
+          <a href="mailto:amirabachemagar2004@gmail.com" class="btn btn-outline-custom">Contact <i class="bi bi-envelope"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-5 d-none d-lg-flex justify-content-center" data-aos="fade-up" data-aos-duration="600" data-aos-delay="120">
+        <div class="hero-card-stack" id="heroCardStack">
+          <div class="floating-card card-html">
+            <i class="bi bi-filetype-html"></i> HTML5
+          </div>
+          <div class="floating-card card-css">
+            <i class="bi bi-filetype-css"></i> CSS3
+          </div>
+          <div class="floating-card card-js">
+            <i class="bi bi-filetype-js"></i> JS
+          </div>
+          <div class="floating-card card-php">
+            <i class="bi bi-filetype-php"></i> PHP
+          </div>
+          <div class="hero-avatar">
+            <img
+              src="images/profile.jpeg"
+              alt="Portrait of Amira Bache Magar"
+              class="hero-avatar-img"
+              width="120"
+              height="120"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <div class="scroll-dot"></div>
+  </div>
+</section>
+
+<!-- ============================================================
+     TOPIC PAGES — links to separate files
+============================================================ -->
+<section id="topics" class="content-section section-frontend">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <h2 class="section-title title-solid">Portfolio Topics</h2>
+      <p class="section-lead">Each topic is on its own page with explanations and a working demo — click a card to open it.</p>
+    </div>
+    <div class="row g-4" id="topicCardsGrid">
+      <!-- Filled dynamically by script.js -->
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     PROJECTS
+============================================================ -->
+<section id="projects" class="content-section alt-bg">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <h2 class="section-title">Project Showcase</h2>
+      <p class="section-lead">Practical applications built using the technologies covered in this portfolio.</p>
+    </div>
+    <div class="row g-4">
+
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="project-card solid-card h-100">
+          <div class="project-icon"><i class="bi bi-calculator-fill"></i></div>
+          <h4>Student Grade Calculator</h4>
+          <p>A PHP/MySQL web app where lecturers can enter student scores. The system automatically calculates
+            grades, generates a report PDF, and stores results in a MySQL database.</p>
+          <div class="project-tags">
+            <span class="tag">PHP</span><span class="tag">MySQL</span>
+            <span class="tag">Bootstrap</span><span class="tag">JavaScript</span>
+          </div>
+          <div class="project-highlights mt-3">
+            <small><i class="bi bi-check2"></i> CRUD operations with PDO prepared statements</small><br/>
+            <small><i class="bi bi-check2"></i> Responsive Bootstrap layout</small><br/>
+            <small><i class="bi bi-check2"></i> Input validation (PHP + JS)</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="project-card solid-card h-100">
+          <div class="project-icon"><i class="bi bi-cart-fill"></i></div>
+          <h4>Campus Canteen Ordering System</h4>
+          <p>A dynamic web application allowing students to browse menus, add items to a cart, and place
+            orders. The kitchen receives orders in real-time via auto-refreshing PHP polling.</p>
+          <div class="project-tags">
+            <span class="tag">HTML5</span><span class="tag">CSS3</span>
+            <span class="tag">JavaScript</span><span class="tag">PHP</span>
+          </div>
+          <div class="project-highlights mt-3">
+            <small><i class="bi bi-check2"></i> Session-based PHP cart</small><br/>
+            <small><i class="bi bi-check2"></i> JavaScript fetch API for live updates</small><br/>
+            <small><i class="bi bi-check2"></i> Mobile-first responsive design</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+        <div class="project-card solid-card h-100">
+          <div class="project-icon"><i class="bi bi-person-badge-fill"></i></div>
+          <h4>This ePortfolio</h4>
+          <p>This portfolio itself demonstrates all CET138 learning outcomes: semantic HTML5, modern CSS3
+            with custom properties and animations, Bootstrap 5 components, and interactive JavaScript features.</p>
+          <div class="project-tags">
+            <span class="tag">HTML5</span><span class="tag">CSS3</span>
+            <span class="tag">Bootstrap 5</span>
+          </div>
+          <div class="project-highlights mt-3">
+            <small><i class="bi bi-check2"></i> Multi-page layout with live demos</small><br/>
+            <small><i class="bi bi-check2"></i> Typing animation and scroll effects</small><br/>
+            <small><i class="bi bi-check2"></i> Five separate topic pages with live demos</small>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+============================================================ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <p class="footer-name">Amira Bache Magar</p>
+        <p class="footer-sub">CET138 Full Stack Development · ISMT College, Chitwan</p>
+      </div>
+      <div class="col-md-6 text-md-end mt-3 mt-md-0">
+        <div class="footer-links">
+          <a href="mailto:amirabachemagar2004@gmail.com"><i class="bi bi-envelope-fill"></i> amirabachemagar2004@gmail.com</a>
+          <a href="tel:+9779812983556"><i class="bi bi-telephone-fill"></i> +977 9812983556</a>
+        </div>
+        <p class="footer-copy mt-2">© <span id="footerYear"></span> Amira Bache Magar · CET138 ePortfolio · Built as a dynamic site with HTML, CSS, Bootstrap &amp; JavaScript</p>
+        <p class="footer-dynamic mt-1"><small id="footerVisitInfo"></small></p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-javascript.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-css.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-markup.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-php.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-sql.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

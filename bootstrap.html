@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bootstrap | Amira Bache Magar</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@9..144,500;9..144,600;9..144,700&family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,500;0,6..12,600;0,6..12,700;1,6..12,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="bootstrap">
+<div class="scroll-progress-track" aria-hidden="true"><div class="scroll-progress-bar" id="scrollProgressBar"></div></div>
+<nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><span class="brand-dot"></span>amira.dev</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-center" id="siteNav">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li>
+        <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+        <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+        <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+        <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<main class="page-main">
+<nav class="page-topic-nav" aria-label="Topic navigation">
+  <div class="container">
+    <div class="page-topic-nav-inner">
+<a href="css.html" class="page-topic-link prev"><i class="bi bi-arrow-left"></i> CSS</a>
+      <a href="index.html" class="page-topic-home"><i class="bi bi-house-door"></i> Home</a>
+<a href="javascript.html" class="page-topic-link next">JavaScript <i class="bi bi-arrow-right"></i></a>
+    </div>
+  </div>
+</nav>
+<section id="bootstrap" class="content-section page-content-section alt-bg section-frontend">
+  <div class="container">
+
+    <div class="section-header" data-aos="fade-up" data-aos-duration="500">
+      <h2 class="section-title title-solid">Bootstrap 5 Framework</h2>
+      <p class="section-lead">Building responsive, mobile-first interfaces faster with the world's most popular CSS framework.</p>
+    </div>
+
+    <div class="row g-4 mb-5">
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+        <div class="solid-card h-100">
+          <div class="card-badge">Definition</div>
+          <h4>What is Bootstrap?</h4>
+          <p>Bootstrap is an open-source CSS/JavaScript framework originally built by Twitter engineers (2011).
+            It provides a library of pre-built, responsive UI components — grids, buttons, modals, forms, cards,
+            and more — that dramatically accelerate development.</p>
+          <p>Bootstrap 5 removed the jQuery dependency, introduced its own CSS custom properties, and improved
+            its utility classes system, making it lighter and more modern.</p>
+          <div class="code-block mt-3">
+            <div class="code-header"><span>Installing Bootstrap 5 via CDN</span><button class="copy-btn" data-target="bs1">Copy</button></div>
+            <pre><code class="language-html" id="bs1">&lt;!-- Bootstrap CSS --&gt;
+&lt;link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"&gt;
+
+&lt;!-- Bootstrap JS Bundle (includes Popper) --&gt;
+&lt;script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"&gt;
+&lt;/script&gt;</code></pre>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+        <div class="solid-card h-100">
+          <div class="card-badge">The Grid System</div>
+          <h4>12-Column Responsive Grid</h4>
+          <p>Bootstrap's grid divides the screen into 12 equal columns. You assign column widths using classes
+            like <code>col-md-6</code> (6 columns on medium screens). The grid automatically stacks on mobile.</p>
+          <div class="code-block mt-2">
+            <div class="code-header"><span>Bootstrap Grid Example</span><button class="copy-btn" data-target="bs2">Copy</button></div>
+            <pre><code class="language-html" id="bs2">&lt;div class="container"&gt;
+  &lt;div class="row g-3"&gt;
+
+    &lt;!-- Full width on mobile, half on medium+ --&gt;
+    &lt;div class="col-12 col-md-6"&gt;Left Column&lt;/div&gt;
+    &lt;div class="col-12 col-md-6"&gt;Right Column&lt;/div&gt;
+
+    &lt;!-- Three equal columns on large screens --&gt;
+    &lt;div class="col-12 col-lg-4"&gt;Card 1&lt;/div&gt;
+    &lt;div class="col-12 col-lg-4"&gt;Card 2&lt;/div&gt;
+    &lt;div class="col-12 col-lg-4"&gt;Card 3&lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Live Bootstrap Demo -->
+    <div class="row mb-5" data-aos="fade-up" data-aos-delay="150">
+      <div class="col-12">
+        <div class="solid-card">
+          <div class="card-badge">Live Demo</div>
+          <h4>Bootstrap Components in Action</h4>
+          <p>The components below are real Bootstrap 5 components demonstrating the framework's core features.</p>
+
+          <!-- Tabs to show different components -->
+          <ul class="nav nav-tabs mb-4" id="bsTab" role="tablist">
+            <li class="nav-item" role="presentation">
+              <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#tabGrid" type="button">Grid</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" data-bs-toggle="tab" data-bs-target="#tabCards" type="button">Cards</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" data-bs-toggle="tab" data-bs-target="#tabModal" type="button">Modal</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" data-bs-toggle="tab" data-bs-target="#tabAlert" type="button">Alerts</button>
+            </li>
+          </ul>
+
+          <div class="tab-content" id="bsTabContent">
+            <!-- Grid Tab -->
+            <div class="tab-pane fade show active" id="tabGrid">
+              <div class="row g-2 text-center">
+                <div class="col-12"><div class="bs-grid-demo">col-12 (Full Width)</div></div>
+                <div class="col-md-6"><div class="bs-grid-demo">col-md-6</div></div>
+                <div class="col-md-6"><div class="bs-grid-demo">col-md-6</div></div>
+                <div class="col-md-4"><div class="bs-grid-demo">col-md-4</div></div>
+                <div class="col-md-4"><div class="bs-grid-demo">col-md-4</div></div>
+                <div class="col-md-4"><div class="bs-grid-demo">col-md-4</div></div>
+                <div class="col-3"><div class="bs-grid-demo">col-3</div></div>
+                <div class="col-3"><div class="bs-grid-demo">col-3</div></div>
+                <div class="col-3"><div class="bs-grid-demo">col-3</div></div>
+                <div class="col-3"><div class="bs-grid-demo">col-3</div></div>
+              </div>
+              <p class="insight-text mt-3"><i class="bi bi-lightbulb-fill me-1"></i>
+                Resize the browser window to see columns stack on smaller screens.</p>
+            </div>
+
+            <!-- Cards Tab -->
+            <div class="tab-pane fade" id="tabCards">
+              <div class="row g-3">
+                <div class="col-md-4">
+                  <div class="card bs-card-demo">
+                    <div class="card-body">
+                      <h5 class="card-title"><i class="bi bi-code-slash me-2"></i>Front-End</h5>
+                      <p class="card-text">HTML, CSS, Bootstrap and JavaScript to build user interfaces.</p>
+                      <a href="html.html" class="btn btn-sm btn-primary-custom">Learn HTML</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="card bs-card-demo">
+                    <div class="card-body">
+                      <h5 class="card-title"><i class="bi bi-server me-2"></i>Back-End</h5>
+                      <p class="card-text">PHP and MySQL for server-side logic and database management.</p>
+                      <a href="fullstack.html" class="btn btn-sm btn-primary-custom">Learn PHP</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="card bs-card-demo">
+                    <div class="card-body">
+                      <h5 class="card-title"><i class="bi bi-git me-2"></i>Version Control</h5>
+                      <p class="card-text">Git and GitHub for tracking code changes and collaboration.</p>
+                      <a href="index.html#projects" class="btn btn-sm btn-primary-custom">See Projects</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Modal Tab -->
+            <div class="tab-pane fade" id="tabModal">
+              <p>Click the button below to open a Bootstrap Modal — a dialog box layered above the page.</p>
+              <button type="button" class="btn btn-primary-custom" data-bs-toggle="modal" data-bs-target="#demoModal">
+                <i class="bi bi-box-arrow-up-right me-2"></i>Open Bootstrap Modal
+              </button>
+              <div class="code-block mt-3">
+                <div class="code-header"><span>Bootstrap Modal HTML</span><button class="copy-btn" data-target="bs3">Copy</button></div>
+                <pre><code class="language-html" id="bs3">&lt;!-- Trigger Button --&gt;
+&lt;button data-bs-toggle="modal" data-bs-target="#myModal"&gt;
+  Open Modal
+&lt;/button&gt;
+
+&lt;!-- Modal Structure --&gt;
+&lt;div class="modal fade" id="myModal"&gt;
+  &lt;div class="modal-dialog"&gt;
+    &lt;div class="modal-content"&gt;
+      &lt;div class="modal-header"&gt;
+        &lt;h5 class="modal-title"&gt;Modal Title&lt;/h5&gt;
+        &lt;button data-bs-dismiss="modal"&gt;&amp;times;&lt;/button&gt;
+      &lt;/div&gt;
+      &lt;div class="modal-body"&gt;Content here&lt;/div&gt;
+      &lt;div class="modal-footer"&gt;
+        &lt;button data-bs-dismiss="modal"&gt;Close&lt;/button&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+              </div>
+            </div>
+
+            <!-- Alerts Tab -->
+            <div class="tab-pane fade" id="tabAlert">
+              <p>Bootstrap provides colour-coded alert components for feedback messages:</p>
+              <div class="alert alert-success" role="alert">
+                <i class="bi bi-check-circle-fill me-2"></i><strong>Success!</strong> Your form was submitted successfully.
+              </div>
+              <div class="alert alert-warning" role="alert">
+                <i class="bi bi-exclamation-triangle-fill me-2"></i><strong>Warning:</strong> Your session will expire in 5 minutes.
+              </div>
+              <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                <i class="bi bi-x-circle-fill me-2"></i><strong>Error!</strong> Something went wrong. Please try again.
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+              </div>
+              <div class="alert alert-info" role="alert">
+                <i class="bi bi-info-circle-fill me-2"></i><strong>Info:</strong> This alert is dismissible (click × above).
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap Utilities -->
+    <div class="row" data-aos="fade-up">
+      <div class="col-12">
+        <div class="solid-card">
+          <div class="card-badge">Best Practices</div>
+          <h4>Bootstrap Utility Classes — Key Examples</h4>
+          <div class="row g-3">
+            <div class="col-md-3">
+              <h6>Spacing</h6>
+              <code>m-0 to m-5</code> — margin<br/>
+              <code>p-0 to p-5</code> — padding<br/>
+              <code>mt, mb, ms, me</code> — directional<br/>
+              <code>mx-auto</code> — center block
+            </div>
+            <div class="col-md-3">
+              <h6>Flexbox</h6>
+              <code>d-flex</code> — enable flex<br/>
+              <code>justify-content-*</code><br/>
+              <code>align-items-*</code><br/>
+              <code>flex-wrap</code>
+            </div>
+            <div class="col-md-3">
+              <h6>Visibility</h6>
+              <code>d-none</code> — hide<br/>
+              <code>d-md-block</code> — show md+<br/>
+              <code>d-lg-none</code> — hide lg+<br/>
+              <code>invisible</code>
+            </div>
+            <div class="col-md-3">
+              <h6>Text</h6>
+              <code>text-center</code><br/>
+              <code>fw-bold / fw-light</code><br/>
+              <code>fs-1 to fs-6</code><br/>
+              <code>text-truncate</code>
+            </div>
+          </div>
+          <p class="insight-text mt-3"><i class="bi bi-lightbulb-fill me-1"></i>
+            <strong>Best Practice:</strong> Use Bootstrap utilities for spacing and display, but write
+            custom CSS for brand-specific styling so you're not fighting Bootstrap's defaults.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <p class="footer-name">Amira Bache Magar</p>
+        <p class="footer-sub">CET138 Full Stack Development Â· ISMT College, Chitwan</p>
+      </div>
+      <div class="col-md-6 text-md-end mt-3 mt-md-0">
+        <div class="footer-links">
+          <a href="mailto:amirabachemagar2004@gmail.com"><i class="bi bi-envelope-fill"></i> amirabachemagar2004@gmail.com</a>
+          <a href="tel:+9779812983556"><i class="bi bi-telephone-fill"></i> +977 9812983556</a>
+        </div>
+        <p class="footer-copy mt-2">Â© <span id="footerYear"></span> Amira Bache Magar Â· CET138 ePortfolio</p>
+        <p class="footer-dynamic mt-1"><small id="footerVisitInfo"></small></p>
+      </div>
+    </div>
+  </div>
+</footer>
+<!-- Bootstrap Modal (Demo) -->
+<div class="modal fade" id="demoModal" tabindex="-1" aria-labelledby="demoModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content modal-custom">
+      <div class="modal-header">
+        <h5 class="modal-title" id="demoModalLabel">
+          <i class="bi bi-info-circle-fill me-2 text-accent"></i>Bootstrap Modal Demo
+        </h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <p>This is a Bootstrap 5 Modal component. It sits in an overlay layer above the main page content,
+          directing the user's attention to important information or an action.</p>
+        <p><strong>How it works:</strong></p>
+        <ul>
+          <li>The <code>data-bs-toggle="modal"</code> attribute on the button triggers it</li>
+          <li>The <code>data-bs-target="#demoModal"</code> links it to this element's ID</li>
+          <li>Bootstrap's JS bundle handles the show/hide animation automatically</li>
+          <li>A backdrop appears behind the modal to focus attention</li>
+        </ul>
+        <p>No custom JavaScript is needed — Bootstrap handles it all declaratively through HTML attributes.</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-outline-custom" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary-custom" data-bs-dismiss="modal">Got it!</button>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-javascript.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-css.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-markup.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-php.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-sql.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HTML | Amira Bache Magar</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@9..144,500;9..144,600;9..144,700&family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,500;0,6..12,600;0,6..12,700;1,6..12,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="html">
+<div class="scroll-progress-track" aria-hidden="true"><div class="scroll-progress-bar" id="scrollProgressBar"></div></div>
+<nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><span class="brand-dot"></span>amira.dev</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-center" id="siteNav">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li>
+        <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+        <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+        <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+        <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<main class="page-main">
+<nav class="page-topic-nav" aria-label="Topic navigation">
+  <div class="container">
+    <div class="page-topic-nav-inner">
+<a href="fullstack.html" class="page-topic-link prev"><i class="bi bi-arrow-left"></i> Full Stack</a>
+      <a href="index.html" class="page-topic-home"><i class="bi bi-house-door"></i> Home</a>
+<a href="css.html" class="page-topic-link next">CSS <i class="bi bi-arrow-right"></i></a>
+    </div>
+  </div>
+</nav>
+<section id="html" class="content-section page-content-section alt-bg section-frontend">
+  <div class="container">
+
+    <div class="section-header" data-aos="fade-up" data-aos-duration="500">
+      <h2 class="section-title title-solid">HTML — HyperText Markup Language</h2>
+      <p class="section-lead">The skeleton of every web page — semantic, accessible, structured content.</p>
+    </div>
+
+    <div class="row g-4 mb-5">
+      <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="solid-card h-100">
+          <div class="card-badge">Definition</div>
+          <h4>What is HTML?</h4>
+          <p>HTML (HyperText Markup Language) is the standard language for creating web pages. It defines the
+            <strong>structure and meaning</strong> of content using a system of elements (tags). A browser reads
+            HTML and renders it visually.</p>
+          <p>HTML is not a programming language — it cannot perform calculations or logic. Its job is to
+            <em>describe content</em>: "this is a heading", "this is a paragraph", "this is a list".</p>
+        </div>
+      </div>
+      <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="solid-card h-100">
+          <div class="card-badge">Semantic HTML</div>
+          <h4>Why Semantic Elements?</h4>
+          <p>Semantic HTML uses elements that carry <strong>meaning</strong>, not just appearance.
+            Instead of using <code>&lt;div&gt;</code> for everything, we use
+            <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>,
+            <code>&lt;article&gt;</code>, <code>&lt;footer&gt;</code>.</p>
+          <ul class="insight-list">
+            <li><i class="bi bi-check-circle-fill"></i> Improves <strong>accessibility</strong> for screen readers</li>
+            <li><i class="bi bi-check-circle-fill"></i> Better <strong>SEO</strong> — search engines understand content</li>
+            <li><i class="bi bi-check-circle-fill"></i> Cleaner, <strong>maintainable</strong> code structure</li>
+            <li><i class="bi bi-check-circle-fill"></i> Industry <strong>best practice</strong> standard</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+        <div class="solid-card h-100">
+          <div class="card-badge">Key Features</div>
+          <h4>Essential HTML Concepts</h4>
+          <ul class="insight-list">
+            <li><i class="bi bi-arrow-right-circle-fill"></i> <strong>Elements &amp; Tags</strong> — building blocks of a page</li>
+            <li><i class="bi bi-arrow-right-circle-fill"></i> <strong>Attributes</strong> — provide extra info (id, class, href)</li>
+            <li><i class="bi bi-arrow-right-circle-fill"></i> <strong>Forms</strong> — collect user input</li>
+            <li><i class="bi bi-arrow-right-circle-fill"></i> <strong>Tables</strong> — structured data display</li>
+            <li><i class="bi bi-arrow-right-circle-fill"></i> <strong>Meta tags</strong> — SEO and page description</li>
+            <li><i class="bi bi-arrow-right-circle-fill"></i> <strong>Accessibility</strong> — ARIA labels and roles</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Code Example -->
+    <div class="row g-4 mb-5">
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+        <div class="solid-card h-100">
+          <div class="card-badge">Code Example</div>
+          <h4>Semantic HTML Page Structure</h4>
+          <p>This example shows how a professionally structured HTML page should be written — using semantic elements, meta tags, and accessible markup.</p>
+          <div class="code-block">
+            <div class="code-header"><span>Semantic HTML Structure</span><button class="copy-btn" data-target="html1">Copy</button></div>
+            <pre><code class="language-html" id="html1">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;meta name="description" content="Portfolio of Amira Bache Magar"&gt;
+  &lt;title&gt;My Portfolio&lt;/title&gt;
+  &lt;link rel="stylesheet" href="style.css"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+  &lt;!-- Site navigation --&gt;
+  &lt;header&gt;
+    &lt;nav aria-label="Main Navigation"&gt;
+      &lt;ul&gt;
+        &lt;li&gt;&lt;a href="#about"&gt;About&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="index.html#projects"&gt;Projects&lt;/a&gt;&lt;/li&gt;
+      &lt;/ul&gt;
+    &lt;/nav&gt;
+  &lt;/header&gt;
+
+  &lt;!-- Main content area --&gt;
+  &lt;main&gt;
+    &lt;section id="about" aria-labelledby="about-heading"&gt;
+      &lt;h1 id="about-heading"&gt;About Me&lt;/h1&gt;
+      &lt;p&gt;Full-stack developer studying in Chitwan.&lt;/p&gt;
+    &lt;/section&gt;
+
+    &lt;!-- Article for standalone content --&gt;
+    &lt;article&gt;
+      &lt;h2&gt;Latest Project&lt;/h2&gt;
+      &lt;figure&gt;
+        &lt;img src="project.png" alt="Screenshot of grade calculator"&gt;
+        &lt;figcaption&gt;Student Grade Calculator App&lt;/figcaption&gt;
+      &lt;/figure&gt;
+    &lt;/article&gt;
+  &lt;/main&gt;
+
+  &lt;footer&gt;
+    &lt;address&gt;Contact: amirabachemagar2004@gmail.com&lt;/address&gt;
+  &lt;/footer&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+        <div class="solid-card h-100">
+          <div class="card-badge">Interactive Demo</div>
+          <h4>Live HTML Form Builder</h4>
+          <p>This demo shows core HTML form elements working in real-time. Fill in the form and see the output below.</p>
+          <!-- Live HTML Form Demo -->
+          <form id="htmlFormDemo" novalidate>
+            <div class="demo-form-group">
+              <label for="demoName">Full Name <span class="req">*</span></label>
+              <input type="text" id="demoName" placeholder="Enter your name" class="demo-input" required />
+            </div>
+            <div class="demo-form-group">
+              <label for="demoEmail">Email Address <span class="req">*</span></label>
+              <input type="email" id="demoEmail" placeholder="you@email.com" class="demo-input" required />
+            </div>
+            <div class="demo-form-group">
+              <label for="demoRole">Role</label>
+              <select id="demoRole" class="demo-input">
+                <option value="">-- Select a role --</option>
+                <option value="frontend">Front-End Developer</option>
+                <option value="backend">Back-End Developer</option>
+                <option value="fullstack">Full-Stack Developer</option>
+              </select>
+            </div>
+            <div class="demo-form-group">
+              <label for="demoSkills">Skills</label>
+              <div class="checkbox-group">
+                <label><input type="checkbox" name="skills" value="HTML" /> HTML</label>
+                <label><input type="checkbox" name="skills" value="CSS" /> CSS</label>
+                <label><input type="checkbox" name="skills" value="JS" /> JavaScript</label>
+                <label><input type="checkbox" name="skills" value="PHP" /> PHP</label>
+              </div>
+            </div>
+            <button type="button" class="btn btn-primary-custom w-100" id="previewFormBtn">
+              Preview Output <i class="bi bi-eye ms-1"></i>
+            </button>
+          </form>
+          <div id="formPreview" class="form-preview mt-3" style="display:none;"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- HTML5 Features Table -->
+    <div class="row" data-aos="fade-up" data-aos-delay="100">
+      <div class="col-12">
+        <div class="solid-card">
+          <div class="card-badge">HTML5 Features</div>
+          <h4>Key HTML5 Elements Reference</h4>
+          <div class="table-responsive">
+            <table class="demo-table">
+              <thead>
+                <tr><th>Element</th><th>Purpose</th><th>Example Usage</th><th>Semantic?</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><code>&lt;header&gt;</code></td><td>Introductory content or navigation</td><td>Site logo + nav bar</td><td><span class="badge-yes">Yes</span></td></tr>
+                <tr><td><code>&lt;nav&gt;</code></td><td>Navigation links block</td><td>Menu, breadcrumbs</td><td><span class="badge-yes">Yes</span></td></tr>
+                <tr><td><code>&lt;main&gt;</code></td><td>Primary page content</td><td>One per page</td><td><span class="badge-yes">Yes</span></td></tr>
+                <tr><td><code>&lt;article&gt;</code></td><td>Self-contained content</td><td>Blog post, news item</td><td><span class="badge-yes">Yes</span></td></tr>
+                <tr><td><code>&lt;section&gt;</code></td><td>Thematic grouping</td><td>About, Skills, Contact</td><td><span class="badge-yes">Yes</span></td></tr>
+                <tr><td><code>&lt;aside&gt;</code></td><td>Tangentially related content</td><td>Sidebar, callout box</td><td><span class="badge-yes">Yes</span></td></tr>
+                <tr><td><code>&lt;figure&gt;</code></td><td>Self-contained media with caption</td><td>Image + figcaption</td><td><span class="badge-yes">Yes</span></td></tr>
+                <tr><td><code>&lt;details&gt;</code></td><td>Expandable disclosure widget</td><td>FAQ accordion</td><td><span class="badge-yes">Yes</span></td></tr>
+                <tr><td><code>&lt;div&gt;</code></td><td>Generic block container (no meaning)</td><td>Layout wrappers only</td><td><span class="badge-no">No</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="mt-3 insight-text"><i class="bi bi-lightbulb-fill me-1"></i>
+            <strong>Best Practice:</strong> Use <code>&lt;div&gt;</code> only when no semantic element fits.
+            Overusing divs (called "div soup") is a common beginner mistake that hurts accessibility and SEO.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <p class="footer-name">Amira Bache Magar</p>
+        <p class="footer-sub">CET138 Full Stack Development Â· ISMT College, Chitwan</p>
+      </div>
+      <div class="col-md-6 text-md-end mt-3 mt-md-0">
+        <div class="footer-links">
+          <a href="mailto:amirabachemagar2004@gmail.com"><i class="bi bi-envelope-fill"></i> amirabachemagar2004@gmail.com</a>
+          <a href="tel:+9779812983556"><i class="bi bi-telephone-fill"></i> +977 9812983556</a>
+        </div>
+        <p class="footer-copy mt-2">Â© <span id="footerYear"></span> Amira Bache Magar Â· CET138 ePortfolio</p>
+        <p class="footer-dynamic mt-1"><small id="footerVisitInfo"></small></p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-javascript.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-css.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-markup.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-php.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-sql.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

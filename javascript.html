@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JavaScript | Amira Bache Magar</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@9..144,500;9..144,600;9..144,700&family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,500;0,6..12,600;0,6..12,700;1,6..12,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="javascript">
+<div class="scroll-progress-track" aria-hidden="true"><div class="scroll-progress-bar" id="scrollProgressBar"></div></div>
+<nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><span class="brand-dot"></span>amira.dev</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-center" id="siteNav">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li>
+        <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+        <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+        <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+        <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<main class="page-main">
+<nav class="page-topic-nav" aria-label="Topic navigation">
+  <div class="container">
+    <div class="page-topic-nav-inner">
+<a href="bootstrap.html" class="page-topic-link prev"><i class="bi bi-arrow-left"></i> Bootstrap</a>
+      <a href="index.html" class="page-topic-home"><i class="bi bi-house-door"></i> Home</a>
+<span class="page-topic-spacer"></span>
+    </div>
+  </div>
+</nav>
+<section id="javascript" class="content-section page-content-section section-frontend">
+  <div class="container">
+
+    <div class="section-header" data-aos="fade-up" data-aos-duration="500">
+      <h2 class="section-title title-solid">JavaScript</h2>
+      <p class="section-lead">Bringing web pages to life — interactivity, DOM manipulation, and dynamic content.</p>
+    </div>
+
+    <div class="row g-4 mb-5">
+      <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="solid-card h-100">
+          <div class="card-badge">Definition</div>
+          <h4>What is JavaScript?</h4>
+          <p>JavaScript (JS) is a high-level, interpreted programming language that runs directly in the browser.
+            It enables dynamic behaviour: responding to user actions, updating page content without refresh,
+            validating forms, and communicating with servers via APIs.</p>
+          <p>Unlike HTML (structure) and CSS (style), JavaScript adds <strong>behaviour</strong> to the triad of web technologies.</p>
+        </div>
+      </div>
+      <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="solid-card h-100">
+          <div class="card-badge">Core Concepts</div>
+          <h4>Essential JS Concepts</h4>
+          <ul class="insight-list">
+            <li><i class="bi bi-lightning-fill"></i> <strong>Variables</strong> — <code>let</code>, <code>const</code>, <code>var</code></li>
+            <li><i class="bi bi-lightning-fill"></i> <strong>Functions</strong> — regular, arrow, async</li>
+            <li><i class="bi bi-lightning-fill"></i> <strong>DOM Manipulation</strong> — select &amp; modify elements</li>
+            <li><i class="bi bi-lightning-fill"></i> <strong>Events</strong> — click, submit, scroll, keypress</li>
+            <li><i class="bi bi-lightning-fill"></i> <strong>Arrays &amp; Objects</strong> — data structures</li>
+            <li><i class="bi bi-lightning-fill"></i> <strong>Fetch API</strong> — AJAX / async data fetching</li>
+            <li><i class="bi bi-lightning-fill"></i> <strong>ES6+ features</strong> — destructuring, spread, modules</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+        <div class="solid-card h-100">
+          <div class="card-badge">Why JS Matters</div>
+          <h4>Real-World Relevance</h4>
+          <p>JavaScript is the <strong>only programming language</strong> natively supported by all browsers,
+            making it essential for any web developer.</p>
+          <p>Modern JS (ES2015+) has also expanded far beyond the browser — Node.js runs JS on servers,
+            React and Vue build complex UIs, and React Native targets mobile apps — but in full-stack
+            web development, JS's primary role is <em>client-side interactivity.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- JS Code Examples + Interactive Demos -->
+    <div class="row g-4 mb-5">
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+        <div class="solid-card h-100">
+          <div class="card-badge">Code Example</div>
+          <h4>DOM Manipulation &amp; Events</h4>
+          <div class="code-block">
+            <div class="code-header"><span>JavaScript — ES6+ Fundamentals</span><button class="copy-btn" data-target="js1">Copy</button></div>
+            <pre><code class="language-javascript" id="js1">// ── 1. Variables (ES6) ──────────────────────────────
+const studentName = "Amira";   // const: never reassigned
+let score = 0;                  // let: can be updated
+
+// ── 2. Arrow Function ───────────────────────────────
+const gradeStudent = (score) => {
+  if (score >= 70) return "Distinction";
+  if (score >= 55) return "Merit";
+  if (score >= 40) return "Pass";
+  return "Fail";
+};
+
+// ── 3. DOM Selection & Manipulation ─────────────────
+const btn   = document.getElementById("submitBtn");
+const output = document.querySelector(".output");
+
+// ── 4. Event Listener ───────────────────────────────
+btn.addEventListener("click", () => {
+  const inputScore = +document.getElementById("scoreInput").value;
+  const grade = gradeStudent(inputScore);
+
+  // ── 5. Template Literals ─────────────────────────
+  output.innerHTML = `
+    &lt;p&gt;Student: &lt;strong&gt;${studentName}&lt;/strong&gt;&lt;/p&gt;
+    &lt;p&gt;Score: &lt;strong&gt;${inputScore}%&lt;/strong&gt;&lt;/p&gt;
+    &lt;p&gt;Grade: &lt;strong class="grade ${grade.toLowerCase()}"&gt;
+      ${grade}
+    &lt;/strong&gt;&lt;/p&gt;
+  `;
+});
+
+// ── 6. Array Methods ────────────────────────────────
+const scores = [72, 45, 88, 61, 93];
+const passed = scores.filter(s => s >= 40);       // [72,45,88,61,93]
+const doubled = scores.map(s => s * 2);           // doubles each
+const avg = scores.reduce((a,b) => a+b, 0) / scores.length;</code></pre>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+        <div class="solid-card h-100">
+          <div class="card-badge">Interactive Demo 1</div>
+          <h4>Grade Calculator</h4>
+          <p>Enter a score to see JavaScript DOM manipulation and conditional logic in action.</p>
+          <div class="js-demo-box">
+            <div class="demo-form-group">
+              <label for="gradeInput">Student Score (0–100)</label>
+              <input type="number" id="gradeInput" min="0" max="100" placeholder="e.g. 75" class="demo-input" />
+            </div>
+            <div class="demo-form-group">
+              <label for="studentNameInput">Student Name</label>
+              <input type="text" id="studentNameInput" placeholder="e.g. Amira" class="demo-input" />
+            </div>
+            <button class="btn btn-primary-custom w-100 mb-3" id="calcGradeBtn">
+              Calculate Grade <i class="bi bi-calculator ms-1"></i>
+            </button>
+            <div id="gradeResult" class="grade-result" style="display:none;"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row g-4 mb-5">
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+        <div class="solid-card h-100">
+          <div class="card-badge">Interactive Demo 2</div>
+          <h4>To-Do List (Array Manipulation)</h4>
+          <p>Demonstrates arrays, DOM creation, event delegation, and local state management.</p>
+          <div class="todo-app">
+            <div class="todo-input-row">
+              <input type="text" id="todoInput" placeholder="Add a new task..." class="demo-input flex-grow-1" />
+              <button id="addTodoBtn" class="btn btn-primary-custom"><i class="bi bi-plus-lg"></i></button>
+            </div>
+            <ul id="todoList" class="todo-list mt-3"></ul>
+            <div class="todo-footer">
+              <span id="todoCount">0 tasks</span>
+              <button id="clearDoneBtn" class="btn btn-sm btn-outline-custom">Clear Done</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+        <div class="solid-card h-100">
+          <div class="card-badge">Code Example</div>
+          <h4>Fetch API — Async JavaScript</h4>
+          <p>Modern JavaScript uses <code>async/await</code> with the <code>Fetch API</code> to request data
+            from servers without reloading the page (AJAX).</p>
+          <div class="code-block">
+            <div class="code-header"><span>Fetch API with async/await</span><button class="copy-btn" data-target="js2">Copy</button></div>
+            <pre><code class="language-javascript" id="js2">// Fetch data from a PHP API endpoint
+async function loadProjects() {
+  // Show loading state
+  const container = document.getElementById("projects");
+  container.innerHTML = "&lt;p&gt;Loading...&lt;/p&gt;";
+
+  try {
+    // Fetch returns a Promise – await pauses until resolved
+    const response = await fetch("/api/projects.php");
+
+    // Check HTTP status (200 = OK)
+    if (!response.ok) {
+      throw new Error(`HTTP error: ${response.status}`);
+    }
+
+    // Parse JSON from PHP response
+    const projects = await response.json();
+
+    // Render each project using map + join
+    container.innerHTML = projects
+      .map(p => `
+        &lt;div class="card"&gt;
+          &lt;h3&gt;${p.title}&lt;/h3&gt;
+          &lt;p&gt;${p.description}&lt;/p&gt;
+          &lt;span class="badge"&gt;${p.tech_stack}&lt;/span&gt;
+        &lt;/div&gt;
+      `)
+      .join("");
+
+  } catch (error) {
+    // Always handle errors gracefully
+    container.innerHTML = `&lt;p class="error"&gt;${error.message}&lt;/p&gt;`;
+    console.error("Fetch failed:", error);
+  }
+}
+
+// Call on page load
+document.addEventListener("DOMContentLoaded", loadProjects);</code></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- JS Quiz -->
+    <div class="row" data-aos="fade-up">
+      <div class="col-12">
+        <div class="solid-card">
+          <div class="card-badge">Interactive Demo 3</div>
+          <h4>JavaScript Quiz — Test Your Knowledge</h4>
+          <p>A quiz built entirely with JavaScript — demonstrating arrays, objects, DOM events, and conditional rendering.</p>
+          <div id="quizContainer">
+            <div id="quizQuestion" class="quiz-question"></div>
+            <div id="quizOptions" class="quiz-options"></div>
+            <div id="quizFeedback" class="quiz-feedback" style="display:none;"></div>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+              <span id="quizProgress" class="quiz-progress">Question 1 / 5</span>
+              <button id="quizNextBtn" class="btn btn-primary-custom" style="display:none;">Next <i class="bi bi-arrow-right ms-1"></i></button>
+            </div>
+          </div>
+          <div id="quizResult" style="display:none;" class="quiz-result"></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <p class="footer-name">Amira Bache Magar</p>
+        <p class="footer-sub">CET138 Full Stack Development Â· ISMT College, Chitwan</p>
+      </div>
+      <div class="col-md-6 text-md-end mt-3 mt-md-0">
+        <div class="footer-links">
+          <a href="mailto:amirabachemagar2004@gmail.com"><i class="bi bi-envelope-fill"></i> amirabachemagar2004@gmail.com</a>
+          <a href="tel:+9779812983556"><i class="bi bi-telephone-fill"></i> +977 9812983556</a>
+        </div>
+        <p class="footer-copy mt-2">Â© <span id="footerYear"></span> Amira Bache Magar Â· CET138 ePortfolio</p>
+        <p class="footer-dynamic mt-1"><small id="footerVisitInfo"></small></p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-javascript.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-css.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-markup.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-php.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-sql.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

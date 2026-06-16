@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSS | Amira Bache Magar</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@9..144,500;9..144,600;9..144,700&family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,500;0,6..12,600;0,6..12,700;1,6..12,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="css">
+<div class="scroll-progress-track" aria-hidden="true"><div class="scroll-progress-bar" id="scrollProgressBar"></div></div>
+<nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><span class="brand-dot"></span>amira.dev</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-center" id="siteNav">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li>
+        <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+        <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+        <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+        <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<main class="page-main">
+<nav class="page-topic-nav" aria-label="Topic navigation">
+  <div class="container">
+    <div class="page-topic-nav-inner">
+<a href="html.html" class="page-topic-link prev"><i class="bi bi-arrow-left"></i> HTML</a>
+      <a href="index.html" class="page-topic-home"><i class="bi bi-house-door"></i> Home</a>
+<a href="bootstrap.html" class="page-topic-link next">Bootstrap <i class="bi bi-arrow-right"></i></a>
+    </div>
+  </div>
+</nav>
+<section id="css" class="content-section page-content-section section-css-light">
+  <div class="container">
+
+    <div class="section-header" data-aos="fade-up" data-aos-duration="500">
+      <h2 class="section-title title-solid title-css">CSS — Cascading Style Sheets</h2>
+      <p class="section-lead">Transforming raw HTML into clear, responsive layouts — colours, spacing, and motion.</p>
+    </div>
+
+    <div class="row g-4 mb-5">
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+        <div class="solid-card h-100">
+          <div class="card-badge">Definition</div>
+          <h4>What is CSS?</h4>
+          <p>CSS (Cascading Style Sheets) is the language that controls how HTML content <strong>looks and feels</strong>.
+            Without CSS, every web page would be plain black text on a white background — identical to a raw text file.</p>
+          <p>The word <em>"cascading"</em> is fundamental: styles flow down from parent to child elements and multiple
+            rules can apply to the same element — resolved by the <strong>specificity algorithm</strong>.</p>
+          <ul class="insight-list mt-3">
+            <li><i class="bi bi-palette-fill"></i> <strong>Colours, fonts, spacing</strong> — visual styling</li>
+            <li><i class="bi bi-grid-3x3-gap-fill"></i> <strong>Flexbox &amp; Grid</strong> — modern layout systems</li>
+            <li><i class="bi bi-phone-fill"></i> <strong>Media queries</strong> — responsive design</li>
+            <li><i class="bi bi-stars"></i> <strong>Animations &amp; transitions</strong> — motion design</li>
+            <li><i class="bi bi-sliders"></i> <strong>CSS custom properties</strong> — design tokens / theming</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+        <div class="solid-card h-100">
+          <div class="card-badge">The Cascade &amp; Specificity</div>
+          <h4>How CSS Resolves Conflicts</h4>
+          <p>When multiple CSS rules target the same element, the browser uses <strong>specificity</strong> and
+            <strong>order</strong> to decide which rule wins. Understanding this prevents frustrating styling bugs.</p>
+          <div class="specificity-chart">
+            <div class="spec-row">
+              <div class="spec-bar" style="width:10%"></div>
+              <span><code>* (universal)</code> — 0 points</span>
+            </div>
+            <div class="spec-row">
+              <div class="spec-bar" style="width:25%"></div>
+              <span><code>p, div (element)</code> — 1 point</span>
+            </div>
+            <div class="spec-row">
+              <div class="spec-bar" style="width:50%"></div>
+              <span><code>.class, [attr]</code> — 10 points</span>
+            </div>
+            <div class="spec-row">
+              <div class="spec-bar" style="width:75%"></div>
+              <span><code>#id</code> — 100 points</span>
+            </div>
+            <div class="spec-row">
+              <div class="spec-bar" style="width:100%; background: var(--accent-red)"></div>
+              <span><code>style="" (inline)</code> — 1000 points</span>
+            </div>
+          </div>
+          <p class="insight-text mt-3"><i class="bi bi-lightbulb-fill me-1"></i>
+            Avoid using <code>!important</code> — it breaks the cascade and makes debugging very difficult.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Code + Live Demo -->
+    <div class="row g-4 mb-5">
+      <div class="col-lg-7" data-aos="fade-up" data-aos-delay="100">
+        <div class="solid-card h-100">
+          <div class="card-badge">Code Example</div>
+          <h4>Modern CSS Techniques</h4>
+          <div class="code-block">
+            <div class="code-header"><span>CSS — Variables, Flexbox, Grid, Animation</span><button class="copy-btn" data-target="css1">Copy</button></div>
+            <pre><code class="language-css" id="css1">/* ── 1. CSS Custom Properties (Variables) ──────────── */
+:root {
+  --clr-primary:  #7c3aed;
+  --clr-accent:   #06b6d4;
+  --clr-bg:       #0f0f1a;
+  --clr-surface:  rgba(255,255,255,0.06);
+  --radius:       12px;
+  --transition:   0.3s ease;
+}
+
+/* ── 2. Flexbox Navigation ──────────────────────────── */
+.navbar {
+  display: flex;
+  justify-content: space-between; /* logo left, links right */
+  align-items: center;            /* vertically centered    */
+  padding: 1rem 2rem;
+  gap: 1rem;
+}
+
+/* ── 3. CSS Grid Layout ─────────────────────────────── */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+/* ── 4. Media Query (Responsive) ───────────────────── */
+@media (max-width: 768px) {
+  .navbar { flex-direction: column; }
+  .projects-grid { grid-template-columns: 1fr; }
+}
+
+/* ── 5. CSS Animation (Keyframes) ──────────────────── */
+@keyframes fadeSlideUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0);     }
+}
+
+.hero-title {
+  animation: fadeSlideUp 0.8s ease forwards;
+}
+
+/* ── 6. Glassmorphism Card ──────────────────────────── */
+.solid-card {
+  background: var(--clr-surface);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: var(--radius);
+  padding: 2rem;
+  transition: transform var(--transition),
+              box-shadow var(--transition);
+}
+
+.solid-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 60px rgba(124,58,237,0.25);
+}</code></pre>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-5" data-aos="fade-up" data-aos-delay="200">
+        <div class="solid-card h-100">
+          <div class="card-badge card-badge-css">Live CSS Playground</div>
+          <h4>Interact with CSS Properties</h4>
+          <p>Move the sliders or pick a colour. Each control applies a real CSS property to the preview box.</p>
+          <div class="css-playground">
+            <div class="playground-box" id="playgroundBox">
+              <span id="playgroundText">Styled with CSS</span>
+            </div>
+            <div class="css-live-output" id="cssLiveOutput" aria-live="polite">
+              <span class="css-live-label">Applied CSS:</span>
+              <code id="cssLiveCode">border-radius: 12px; font-size: 18px; background: #2563eb;</code>
+            </div>
+            <div class="playground-controls">
+              <div class="ctrl-group">
+                <label>Border Radius: <span id="radiusVal">12</span>px</label>
+                <input type="range" min="0" max="50" value="12" id="radiusSlider" class="custom-range" />
+              </div>
+              <div class="ctrl-group">
+                <label>Font Size: <span id="fontVal">18</span>px</label>
+                <input type="range" min="12" max="36" value="18" id="fontSlider" class="custom-range" />
+              </div>
+              <div class="ctrl-group">
+                <label>Background Colour</label>
+                <div class="color-swatches">
+                  <button class="swatch active" data-color="#2563eb" style="background:#2563eb" aria-label="Blue"></button>
+                  <button class="swatch" data-color="#7c3aed" style="background:#7c3aed" aria-label="Purple"></button>
+                  <button class="swatch" data-color="#06b6d4" style="background:#06b6d4" aria-label="Cyan"></button>
+                  <button class="swatch" data-color="#059669" style="background:#059669"></button>
+                  <button class="swatch" data-color="#dc2626" style="background:#dc2626"></button>
+                  <button class="swatch" data-color="#d97706" style="background:#d97706"></button>
+                </div>
+              </div>
+              <div class="ctrl-group">
+                <label>Animation</label>
+                <div class="d-flex gap-2">
+                  <button class="btn btn-sm btn-outline-custom" id="animPulse">Pulse</button>
+                  <button class="btn btn-sm btn-outline-custom" id="animBounce">Bounce</button>
+                  <button class="btn btn-sm btn-outline-custom" id="animReset">Reset</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CSS Box Model -->
+    <div class="row" data-aos="fade-up" data-aos-delay="100">
+      <div class="col-12">
+        <div class="solid-card">
+          <div class="card-badge">Fundamental Concept</div>
+          <h4>The CSS Box Model</h4>
+          <p>Every HTML element is a rectangular box. The box model describes how the browser calculates its size
+            and spacing using four layers.</p>
+          <div class="box-model-diagram">
+            <div class="bm-margin">
+              <span class="bm-label">Margin (space outside border)</span>
+              <div class="bm-border">
+                <span class="bm-label">Border (outline of element)</span>
+                <div class="bm-padding">
+                  <span class="bm-label">Padding (space inside border)</span>
+                  <div class="bm-content">
+                    <span>Content</span>
+                    <small>width × height</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="mt-3 insight-text"><i class="bi bi-lightbulb-fill me-1"></i>
+            <strong>Best Practice:</strong> Always set <code>box-sizing: border-box</code> globally so that
+            padding and border are <em>included</em> in the element's total width, not added on top.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <p class="footer-name">Amira Bache Magar</p>
+        <p class="footer-sub">CET138 Full Stack Development Â· ISMT College, Chitwan</p>
+      </div>
+      <div class="col-md-6 text-md-end mt-3 mt-md-0">
+        <div class="footer-links">
+          <a href="mailto:amirabachemagar2004@gmail.com"><i class="bi bi-envelope-fill"></i> amirabachemagar2004@gmail.com</a>
+          <a href="tel:+9779812983556"><i class="bi bi-telephone-fill"></i> +977 9812983556</a>
+        </div>
+        <p class="footer-copy mt-2">Â© <span id="footerYear"></span> Amira Bache Magar Â· CET138 ePortfolio</p>
+        <p class="footer-dynamic mt-1"><small id="footerVisitInfo"></small></p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-javascript.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-css.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-markup.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-php.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-sql.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
